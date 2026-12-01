@@ -252,3 +252,4 @@
 {"timestamp": "2026-11-25T07:08:52.997577+00:00", "level": "INFO", "source": "backend", "logger": "backend.main", "message": "FRONTEND_DIST: C:\\Users\\SAGARA~1\\AppData\\Local\\Temp\\_MEI301002\\frontend\\dist\\sharemarket-dashboard (index exists: True)"}
 {"timestamp": "2026-11-25T07:08:53.003101+00:00", "level": "INFO", "source": "backend", "logger": "backend.database", "message": "SQLite database initialized at sqlite:///C:/Work/Website_Exe/users.db"}
 {"timestamp": "2026-11-25T07:08:53.069097+00:00", "level": "INFO", "source": "backend", "logger": "backend.main", "message": "Starting ShareMarket Dashboard at http://0.0.0.0:8000"}
+{"timestamp": "2026-11-25T07:08:53.129580+00:00", "level": "INFO", "source": "backend", "logger": "backend.database", "message": "SQLite database initialized at sqlite:///C:/Work/Website_Exe/users.db"}
